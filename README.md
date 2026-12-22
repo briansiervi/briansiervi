@@ -1,7 +1,7 @@
 # Presentation
 
 - 👋 Hi, I’m @briansiervi.
-- 👀 I'm full stack in C#, but I'm looking to improve my JavaScript skills to also create websites in that language, using Angular and Typescript.
+- 👀 I have full-stack experience with C#, as well as back-end development experience in Java and Python, but I am looking to enhance my skills in artificial intelligence.
 - 🌱 I am a technical lead during business hours and outside of business hours I improve my knowledge at [RocketSeat](https://www.rocketseat.com.br/), [Alura](https://www.alura.com.br/) and [DIO](https://web.dio.me).
 - :mortar_board: I have a degree in computer science from the Federal University of Juiz de Fora (UFJF) and a postgraduate degree in business management from the University of São Paulo (USP).
 - :house_with_garden: I live in São Paulo (Brazil 🇧🇷).
