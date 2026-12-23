@@ -19,9 +19,11 @@
 ## IA
   - Studies
     1. NotebookLm: [Repository](https://github.com/briansiervi/java-arquitetura-notebooklm) | Tecnologies: IA, Java, Spring Boot 4, Arquitetura Hexagonal, Open Telemetry, Dynatrace
+    2. IA for Devs: [Repository](https://github.com/briansiervi/ia-para-devs) | Technologies: Python, Jupyter Notebook, Pandas, SkLearn
+
 ## Angular
   - Studies
-    1. Aplicações escaláveis com Angular: [Repository](https://github.com/briansiervi/alura-jornada-milhas) | Tecnologies: Angular, Angular Material, SCSS
+    1. Scalable applications with Angular: [Repository](https://github.com/briansiervi/alura-jornada-milhas) | Tecnologies: Angular, Angular Material, SCSS
 
 ## Devops
   - Studies
